@@ -1,0 +1,4 @@
+[core]
+    remote = mondataremote
+['remote "mondataremote"']
+    url = gdrive://1NwCzMdoGQMpv2SJZt-luiRVMvHuMY40a
